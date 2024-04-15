@@ -27,7 +27,7 @@ ItemID: Integer - References Item.ItemID. Links to a specific item.
 Found: Boolean - Indicates whether the item was found during the hunt. 
 
 Relationships 
-User-ScavengerHunt Relationship: One-to-Many (One user can initiate multiple scavenger hunts, but each hunt is associated with one user). ScavengerHunt-Image Relationship: One-to-Many (Each scavenger hunt can have multiple images, each image belongs to one hunt). 
-Item-Image Relationship: One-to-Many (An item can be photographed multiple times in different hunts, but each image is of one specific item). 
-ScavengerHunt-WalkItems Relationship: One-to-Many (Each scavenger hunt can include searching for multiple items). 
-Item-WalkItems Relationship: One-to-Many (Items can be included in multiple hunts through the WalkItems association, representing a many-to-many relationship facilitated by WalkItems).
+- User-ScavengerHunt Relationship: One-to-Many (One user can initiate multiple scavenger hunts, but each hunt is associated with one user). - ScavengerHunt-Image Relationship: One-to-Many (Each scavenger hunt can have multiple images, each image belongs to one hunt). 
+- Item-Image Relationship: One-to-Many (An item can be photographed multiple times in different hunts, but each image is of one specific item). 
+- ScavengerHunt-WalkItems Relationship: One-to-Many (Each scavenger hunt can include searching for multiple items). 
+- Item-WalkItems Relationship: One-to-Many (Items can be included in multiple hunts through the WalkItems association, representing a many-to-many relationship facilitated by WalkItems).
